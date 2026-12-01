@@ -15,6 +15,7 @@ Many organisms share a remarkable survival strategy: the ability to adjust their
 
 ## Latest News
 
+* **2026.12.01**: Presented our research at the symposium "Frontiers of life science explored with diverse fish models," held at the 49th Annual Meeting of the Molecular Biology Society of Japan (BMB2026, Yokohama).
 * **2026.11.27**: Received the 25th Japan Agricultural Science Progress Award (FY2026) for research on the molecular mechanisms controlling seasonal changes in physiological functions and behavior in vertebrates. [Details (Japanese)](https://www.nougaku.jp/025.html)
 * **2026.11.01**: The chapter "Photoperiodism in animals and its mechanisms" (in Japanese) that I contributed to the book [*Ikimono to Rhythm no Jiten* (Encyclopedia of Biological Rhythms)](https://www.asakura.co.jp/detail.php?book_code=17208), edited by the Japanese Society for Chronobiology, was published by Asakura Publishing.
 * **2026.09.10**: In collaboration with Prof. Tatsuhito Hasegawa (University of Fukui), our study on a new automated system for quantifying temperature tolerance in medaka was published in [*Scientific Reports*](https://www.nature.com/articles/s41598-026-66712-w). The work was also featured on [Earth.com](https://www.earth.com/animals/medaka-cold-tolerance-ai/).
